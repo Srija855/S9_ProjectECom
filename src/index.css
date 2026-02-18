@@ -1,0 +1,143 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f6fb;
+  color: #333;
+}
+
+/* Center Pages (Welcome / Login / Signup) */
+.center {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background: #eaf0ff;
+}
+
+.center h1,
+.center h2 {
+  color: #4a4a8a;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #6c8cff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: #4f6df5;
+  transform: scale(1.05);
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input:focus {
+  border-color: #6c8cff;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  color: #6c8cff;
+  font-weight: bold;
+}
+
+/* Navigation */
+nav span {
+  margin: 0 15px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #555;
+  transition: 0.3s;
+}
+
+nav span:hover {
+  color: #6c8cff;
+}
+
+/* Products Section */
+.products {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Product Card */
+.card {
+  background: white;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Cart Section */
+.cart,
+.payment {
+  padding: 40px;
+  text-align: center;
+}
+
+/* Cart Item */
+.cart-item {
+  background: white;
+  margin: 10px auto;
+  padding: 12px;
+  width: 350px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Payment */
+.payment input {
+  display: block;
+  margin: 10px auto;
+  width: 260px;
+}
+
+/* Payment Button */
+.payment-btn {
+  margin-top: 20px;
+  background-color: #6c8cff;
+}
